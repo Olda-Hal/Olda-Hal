@@ -61,7 +61,7 @@ Feel free to explore my repositories for more projects and contributions.
 ---
 
 > <!--QUOTE_START-->
-> *"The trouble with programmers is that you can never tell what a programmer is doing until it’s too late."* – Seymour Cray
+> *"I don’t always test my code, but when I do, I do it in production."* – Unknown
 > <!--QUOTE_END-->
 
 
